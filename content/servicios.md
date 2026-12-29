@@ -70,7 +70,7 @@ Abogado litigante con más de veinte años de experiencia en derecho del trabajo
 
 <div class="cta-contacto">
   <h2>Agendar una consulta</h2>
-  <p>La primera consulta es de quince minutos y sin costo. Puede elegir la vía que prefiera.</p>
+  <p>Una vez agendada su consulta nos comunicaremos con usted para brindarle los detalles de la misma.</p>
   <div class="cta-botones">
     <a href="https://calendly.com/paulparedes/15min" target="_blank" rel="noopener" class="btn-calendly">
       <i class="fa fa-calendar"></i> Agendar cita (Calendly)
